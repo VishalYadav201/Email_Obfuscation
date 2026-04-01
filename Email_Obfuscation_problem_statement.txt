@@ -1,0 +1,47 @@
+### **Background:**
+
+You are provided with two files:
+
+1. **File A**: A large text file containing various email addresses interspersed within the text.
+2. **File B**: A file listing specific email addresses that need to be obfuscated.
+
+### **Objective:**
+
+Your task is to write a Python program that obfuscates all occurrences of the email addresses listed in File B within File A. The result should be written to a new file, **File C**. Additionally, you should provide a function to revert the changes in File C back to the original text of File A using an additional storage mechanism if needed.
+
+### **Requirements:**
+
+1. **Obfuscation Function**:
+    - Read the email addresses from File B.
+    - Replace each occurrence of these emails in File A with an obfuscated version.
+    - Write the obfuscated content to File C.
+2. **Reversion Function**:
+    - Revert the obfuscated File C back to the original content of File A.
+    - Ensure the reversibility is accurate, assuming additional data storage for mappings is permissible.
+
+### **Example:**
+
+- **File A Content**:
+    
+    ```
+    alice@gmail.com has sent 2000 dollars to bob@hotmail.com. This is audited by carrie@gmail.com.
+    ```
+    
+- **File B Content**:
+    
+    ```
+    alice@gmail.com
+    carrie@gmail.com
+    ```
+    
+- **Expected File C Content After Obfuscation**:
+    
+    ```
+    [some code 1] has sent 2000 dollars to bob@hotmail.com. This is audited by [some code 2].
+    ```
+
+### **Instructions:**
+
+- Implement the obfuscation and reversion functions in Python.
+- Your solution should handle large files efficiently and ensure that only the emails listed in File B are obfuscated.
+- Provide example usage of your functions with file paths as arguments.
